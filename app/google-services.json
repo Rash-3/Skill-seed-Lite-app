@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1033676909411",
+    "firebase_url": "https://skillseedlite08-default-rtdb.firebaseio.com",
+    "project_id": "skillseedlite08",
+    "storage_bucket": "skillseedlite08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033676909411:android:ec090606be06f770c8c156",
+        "android_client_info": {
+          "package_name": "com.example.skillseedlite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXE997lPRTBD-nCrvRaciAMPk5_H8QFEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

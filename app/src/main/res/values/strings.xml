@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App info -->
+    <string name="app_name">SkillSeedLite</string>
+    <string name="splash_tagline">Connecting Local Skills, Effortlessly</string>
+
+    <!-- Login Page -->
+    <string name="login_page">Login Page</string>
+    <string name="username_label">Username:</string>
+    <string name="password_label">Password:</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="new_user_register">New User? Register Here</string>
+    <string name="enter_credentials">Please enter username and password</string>
+    <string name="login_success">Login Successful</string>
+    <string name="login_failed">Invalid Credentials</string>
+
+    <!-- Register Page -->
+    <string name="register_page">Register Page</string>
+    <string name="gender_label">Gender:</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="address_label">Address: %1$s</string>
+    <string name="phone_label">Phone: %1$s</string>
+    <string name="register">Register</string>
+
+    <!-- Toast messages -->
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="registration_success">Registration successful</string>
+    <string name="registration_failed">Registration failed</string>
+
+    <!-- Footer note -->
+    <string name="change_later">You can change this later in settings</string>
+
+    <!-- Main page -->
+    <string name="search_hint">Search jobs</string>
+    <string name="post_job">Post a Job</string>
+    <string name="find_job">Find a Job</string>
+    <string name="nearby_jobs">Nearby Jobs</string>
+    <string name="home">Home</string>
+    <string name="my_jobs">My Jobs</string>
+    <string name="notifications">Notifications</string>
+    <string name="profile">Profile</string>
+
+    <!-- Post Job Page -->
+    <string name="post_job_page">Post Job Page</string>
+    <string name="tailoring">Tailoring</string>
+    <string name="plumbing">Plumbing</string>
+    <string name="electrical_repair">Electrical Repair</string>
+    <string name="carpentry">Carpentry</string>
+    <string name="pottery">Pottery</string>
+    <string name="farming_help">Farming Help</string>
+
+    <!-- Job Detail Page -->
+    <string name="job_details_tailor">Job Details of Tailor</string>
+    <string name="upload_work_image">Upload Work Image</string>
+    <string name="tap_to_upload">Tap above to upload your work photo</string>
+
+    <!-- Input Hints -->
+    <string name="hint_name">Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_address">Address</string>
+    <string name="hint_area">Area</string>
+    <string name="hint_working_hours">Working Hours (e.g., 10:00 AM - 6:00 PM)</string>
+    <string name="hint_work_description">Description of this work</string>
+
+    <!-- Buttons -->
+    <string name="save_job">Save Job</string>
+    <string name="button_save_job">Save Job</string>
+    <string name="button_get_location">Get Current Location</string>
+    <string name="button_add_work_sample">Add Another Work Sample</string>
+
+    <!-- Labels -->
+    <string name="label_work_samples">Upload Your Work Samples</string>
+    <string name="label_work_sample">Work Sample</string>
+    <string name="label_experience">Years of Experience</string>
+
+    <!-- Profile Page -->
+    <string name="profile_details">Profile Details</string>
+    <string name="work_gallery">Work Gallery</string>
+    <string name="add_more_work">Add More Work</string>
+    <string name="no_work_yet">No work uploaded yet</string>
+
+    <!-- Work Detail Page -->
+    <string name="work_detail">Work Detail</string>
+    <string name="description_label">Description</string>
+    <string name="like">Like</string>
+    <string name="comment">Comment</string>
+    <string name="enter_comment">Enter your comment...</string>
+    <string name="send">Send</string>
+    <string name="liked">You liked this work</string>
+    <string name="description">Description</string>
+    <string name="description_placeholder">No description available</string>
+    <string name="send_comment">Send comment</string>
+    <string name="comment_hint">Add a comment...</string>
+    <string name="no_description">No description available</string>
+    <string name="you">You</string>
+    <string name="enter_comment_warning">Please enter a comment</string>
+    <string name="comment_format">%1$s: %2$s</string>
+    
+    <!-- Notification related strings -->
+    <string name="no_notifications">No notifications yet</string>
+    <string name="delete_failed">Failed to delete notification</string>
+    <string name="notification_deleted">Notification deleted</string>
+    <string name="notification_failed">Failed to process notification</string>
+
+    <!-- Other -->
+    <string name="upload_photo">Upload Photo</string>
+    <string name="delete_photo_title">Delete Photo</string>
+    <string name="delete_photo_msg">Do you want to remove this photo?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="voice_input">Voice Input</string>
+    <string name="work_image">Work image</string>
+
+
+    <!-- ======================================== -->
+    <!-- NEW STRINGS ADDED FROM YOUR MISSING LIST -->
+    <!-- ======================================== -->
+
+    <!-- MainActivity -->
+    <string name="voice_prompt_search">Speak the job you want to search for</string>
+    <string name="toast_unable_detect_area">Unable to detect area</string>
+    <string name="toast_no_nearby_activities">No nearby activities.</string>
+    <string name="toast_location_permission_required">Location permission required</string>
+    <string name="toast_wait_for_uploads">Please wait until uploads finish</string>
+    <string name="default_activity_label">Activity</string>
+
+    <!-- ProfileActivity -->
+    <string name="placeholder_user_name">User Name</string>
+    <string name="placeholder_user_phone">+1 234 567 890</string>
+    <string name="placeholder_user_address">123 Main St, City</string>
+    <string name="default_work_label">Work</string>
+
+    <!-- MyJobsActivity -->
+    <string name="toast_not_logged_in">Not logged in</string>
+    <string name="msg_no_jobs_posted">You have not posted any jobs.</string>
+    <string name="msg_failed_load_jobs">Failed to load jobs</string>
+    <string name="status_completed_label">Status: Completed</string>
+    <string name="rated_suffix_format"> • Rated: %1$.1f★</string>
+    <string name="accepted_format">Accepted: %1$s (%2$s)\n%3$s</string>
+    <string name="applications_header">Applications:</string>
+    <string name="msg_no_applications">No applications yet.</string>
+    <string name="msg_failed_load_applications">Failed to load applications</string>
+    <string name="btn_accept">Accept</string>
+    <string name="btn_mark_complete">Mark as Complete</string>
+    <string name="header_completed_jobs">Completed Jobs</string>
+    <string name="header_active_jobs">Active Jobs</string>
+    <string name="toast_failed_accept">Failed to accept</string>
+    <string name="toast_applicant_accepted">Applicant accepted</string>
+    <string name="toast_failed_update_status">Failed to update status</string>
+    <string name="toast_no_accepted_applicant">No accepted applicant for this job</string>
+    <string name="toast_job_marked_complete">Job marked as complete</string>
+    <string name="toast_failed_mark_complete">Failed to mark job as complete</string>
+    <string name="rating_request_message">Rate your experience with %1$s for %2$s</string>
+    <string name="accepted_badge">[ACCEPTED]</string>
+
+    <!-- NotificationsActivity -->
+    <string name="notifications_page_title">Notifications Page</string>
+    <string name="btn_rate_now">Rate Now</string>
+    <string name="btn_delete">Delete</string>
+    <string name="toast_notification_deleted">Notification deleted</string>
+
+    <!-- FindJobActivity -->
+    <string name="toast_failed_load_jobs_generic">Failed to load jobs</string>
+    <string name="toast_no_jobs_found">No jobs found for \'%1$s\'</string>
+
+    <string name="toast_search_failed">Search failed</string>
+    <string name="msg_no_jobs_available">No jobs available</string>
+    <string name="default_job_label">Job</string>
+    <string name="user_image">User Image</string>
+
+
+    <!-- JobViewActivity -->
+    <string name="dialog_register_job_title">Register for this job</string>
+    <string name="hint_your_name">Your name</string>
+    <string name="hint_your_phone">Your phone</string>
+    <string name="hint_your_note">Your need / note</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="toast_invalid_job_owner">Invalid job owner</string>
+    <string name="toast_invalid_job">Invalid job</string>
+    <string name="toast_enter_name_phone">Enter name and phone</string>
+    <string name="notification_applied_message">%1$s applied for your %2$s</string>
+    <string name="toast_applied_success">Applied successfully</string>
+    <string name="toast_apply_failed">Failed to apply</string>
+
+    <!-- WorkDetailActivity -->
+    <string name="toast_comment_posted">Comment posted: %1$s</string>
+    <string name="toast_voice_input_not_supported">Voice input not supported</string>
+
+    <!-- Spinner -->
+    <string-array name="experience_levels">
+        <item>1 year</item>
+        <item>2 years</item>
+        <item>3 years</item>
+        <item>4 years</item>
+        <item>5+ years</item>
+    </string-array>
+
+</resources>

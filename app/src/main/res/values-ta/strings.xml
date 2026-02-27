@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App info -->
+    <string name="app_name">ஸ்கில் சீட் லைட்</string>
+    <string name="splash_tagline">உள்ளூர் திறன்களை எளிதாக இணைக்கும்</string>
+
+    <!-- Login Page -->
+    <string name="login_page">உள்நுழைவு பக்கம்</string>
+    <string name="username_label">பயனர் பெயர்:</string>
+    <string name="password_label">கடவுச்சொல்:</string>
+    <string name="username">பயனர் பெயர்</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="login">உள்நுழை</string>
+    <string name="new_user_register">புதிய பயனரா? இங்கே பதிவு செய்யவும்</string>
+    <string name="enter_credentials">பயனர் பெயர் மற்றும் கடவுச்சொல்லை உள்ளிடவும்</string>
+    <string name="login_success">உள்நுழைவு வெற்றிகரமாக</string>
+    <string name="login_failed">தவறான தகவல்</string>
+
+    <!-- Register Page -->
+    <string name="register_page">பதிவு பக்கம்</string>
+    <string name="gender_label">பாலினம்:</string>
+    <string name="male">ஆண்</string>
+    <string name="female">பெண்</string>
+    <string name="address_label">முகவரி: %1$s</string>
+    <string name="phone_label">தொலைபேசி: %1$s</string>
+    <string name="register">பதிவு செய்</string>
+
+    <!-- Toast messages -->
+    <string name="fill_all_fields">அனைத்து விவரங்களையும் உள்ளிடவும்</string>
+    <string name="registration_success">பதிவு வெற்றிகரமாக முடிந்தது</string>
+    <string name="registration_failed">பதிவு தோல்வியடைந்தது</string>
+
+    <!-- Footer note -->
+    <string name="change_later">பின்னர் அமைப்புகளில் மாற்றலாம்</string>
+
+    <!-- Main page -->
+    <string name="search_hint">வேலை தேடுக</string>
+    <string name="post_job">வேலை பதிவேற்று</string>
+    <string name="find_job">வேலை காண்க</string>
+    <string name="nearby_jobs">அருகிலுள்ள வேலைகள்</string>
+    <string name="home">முகப்பு</string>
+    <string name="my_jobs">என் வேலைகள்</string>
+    <string name="notifications">அறிவிப்புகள்</string>
+    <string name="profile">சுயவிவரம்</string>
+
+    <!-- Post Job Page -->
+    <string name="post_job_page">வேலை பதிவேற்ற பக்கம்</string>
+    <string name="tailoring">தையல் வேலை</string>
+    <string name="plumbing">குழாய் வேலை</string>
+    <string name="electrical_repair">மின்சாதனப் பழுது</string>
+    <string name="carpentry">தச்சு வேலை</string>
+    <string name="pottery">மண் பானை வேலை</string>
+    <string name="farming_help">விவசாய உதவி</string>
+
+    <!-- Job Detail Page -->
+    <string name="job_details_tailor">தையல் வேலை விவரங்கள்</string>
+    <string name="upload_work_image">பணப் புகைப்படம் பதிவேற்று</string>
+    <string name="tap_to_upload">உங்கள் வேலை புகைப்படத்தை பதிவேற்ற அழுத்தவும்</string>
+
+    <!-- Input Hints -->
+    <string name="hint_name">பெயர்</string>
+    <string name="hint_phone">தொலைபேசி எண்</string>
+    <string name="hint_address">முகவரி</string>
+    <string name="hint_area">பகுதி</string>
+    <string name="hint_working_hours">பணிக்காலம் (எ.கா., 10:00 AM - 6:00 PM)</string>
+    <string name="hint_work_description">இந்த வேலை விவரணம்</string>
+
+    <!-- Buttons -->
+    <string name="save_job">வேலை சேமிக்க</string>
+    <string name="button_save_job">வேலை சேமிக்க</string>
+    <string name="button_get_location">தற்போதைய இடத்தைப் பெறுக</string>
+    <string name="button_add_work_sample">வேலை மாதிரியைச் சேர்க்கவும்</string>
+
+    <!-- Labels -->
+    <string name="label_work_samples">உங்கள் வேலை மாதிரிகளை பதிவேற்றுக</string>
+    <string name="label_work_sample">வேலை மாதிரி</string>
+    <string name="label_experience">பணிப் அனுபவ ஆண்டுகள்</string>
+
+    <!-- Profile Page -->
+    <string name="profile_details">சுயவிவர விவரங்கள்</string>
+    <string name="work_gallery">வேலை தொகுப்பு</string>
+    <string name="add_more_work">மேலும் வேலை சேர்க்கவும்</string>
+    <string name="no_work_yet">இன்னும் எந்த வேலைவும் பதிவேற்றப்படவில்லை</string>
+
+    <!-- Work Detail Page -->
+    <string name="work_detail">வேலை விவரம்</string>
+    <string name="description_label">விவரணம்</string>
+    <string name="like">விருப்பு</string>
+    <string name="comment">கருத்து</string>
+    <string name="enter_comment">உங்கள் கருத்தை உள்ளிடவும்…</string>
+    <string name="send">அனுப்பு</string>
+    <string name="liked">இந்த வேலையை நீங்கள் விரும்பினீர்கள்</string>
+    <string name="work_image">பணத்தின் படம்</string>
+
+    <!-- Other -->
+    <string name="upload_photo">புகைப்படத்தை பதிவேற்றவும்</string>
+    <string name="delete_photo_title">புகைப்படத்தை நீக்கவும்</string>
+    <string name="delete_photo_msg">இந்த புகைப்படத்தை நீக்க விரும்புகிறீர்களா?</string>
+    <string name="yes">ஆம்</string>
+    <string name="no">இல்லை</string>
+    <string name="voice_input">வாய்ஸ் உள்ளீடு</string>
+
+    <!-- Description -->
+    <string name="no_description">விளக்கம் இல்லை</string>
+    <string name="comment_hint">உங்கள் கருத்தை கீழே தட்டச்சு செய்யவும்</string>
+    <string name="enter_comment_warning">தயவுசெய்து ஒரு கருத்தை உள்ளிடவும்</string>
+    <string name="comment_format">%1$s: %2$s</string>
+    <string name="you">நீங்கள்</string>
+    
+    <!-- Notification related strings -->
+    <string name="no_notifications">இன்னும் அறிவிப்புகள் இல்லை</string>
+    <string name="delete_failed">அறிவிப்பை நீக்க முடியவில்லை</string>
+    <string name="notification_deleted">அறிவிப்பு நீக்கப்பட்டது</string>
+    <string name="notification_failed">அறிவிப்பை செயல்படுத்த முடியவில்லை</string>
+    <string name="description">விளக்கம்</string>
+    <string name="description_placeholder">விளக்கம் கிடைக்கவில்லை</string>
+    <string name="send_comment">கருத்தை அனுப்பவும்</string>
+
+    <!-- ========================================= -->
+    <!--  ADDED TAMIL TRANSLATIONS FOR MISSING KEYS -->
+    <!-- ========================================= -->
+
+    <!-- MainActivity -->
+    <string name="voice_prompt_search">நீங்கள் தேடும் வேலைப்பெயரை பேசவும்</string>
+    <string name="toast_unable_detect_area">பகுதியை கண்டறிய முடியவில்லை</string>
+    <string name="toast_no_nearby_activities">அருகில் செயல்பாடுகள் இல்லை</string>
+    <string name="toast_location_permission_required">இட அனுமதி தேவையாகிறது</string>
+    <string name="default_activity_label">செயல்</string>
+
+    <!-- ProfileActivity -->
+    <string name="placeholder_user_name">பயனர் பெயர்</string>
+    <string name="placeholder_user_phone">+91 00000 00000</string>
+    <string name="placeholder_user_address">முகவரி இல்லை</string>
+    <string name="default_work_label">வேலை</string>
+
+    <!-- MyJobsActivity -->
+    <string name="toast_not_logged_in">முதலில் உள்நுழையவும்</string>
+    <string name="msg_no_jobs_posted">நீங்கள் எந்த வேலைகளையும் பதிவேற்றவில்லை</string>
+    <string name="msg_failed_load_jobs">வேலைகளை ஏற்ற முடியவில்லை</string>
+    <string name="status_completed_label">நிலை: முடிந்தது</string>
+    <string name="rated_suffix_format"> • மதிப்பீடு: %1$.1f★</string>
+    <string name="accepted_format">ஏற்றுக்கொண்டவர்: %1$s (%2$s)\n%3$s</string>
+    <string name="applications_header">விண்ணப்பங்கள்:</string>
+    <string name="msg_no_applications">இன்னும் எந்த விண்ணப்பமும் இல்லை</string>
+    <string name="msg_failed_load_applications">விண்ணப்பங்களை ஏற்ற முடியவில்லை</string>
+    <string name="btn_accept">ஏற்கவும்</string>
+    <string name="btn_mark_complete">முடிந்ததாக குறிக்கவும்</string>
+    <string name="header_completed_jobs">முடிந்த வேலைகள்</string>
+    <string name="header_active_jobs">செயலில் உள்ள வேலைகள்</string>
+    <string name="toast_failed_accept">ஏற்க முடியவில்லை</string>
+    <string name="toast_applicant_accepted">விண்ணப்பதாரர் ஏற்கப்பட்டார்</string>
+    <string name="toast_failed_update_status">நிலையை மாற்ற முடியவில்லை</string>
+    <string name="toast_no_accepted_applicant">இந்த வேலைக்கு ஏற்கப்பட்டவர் இல்லை</string>
+    <string name="toast_job_marked_complete">வேலை முடிந்ததாக குறிக்கப்பட்டது</string>
+    <string name="toast_failed_mark_complete">முடிந்ததாக குறிக்க முடியவில்லை</string>
+    <string name="rating_request_message">%1$s வழங்கிய %2$s வேலைக்கான உங்கள் அனுபவத்தை மதிப்பிடவும்</string>
+    <string name="accepted_badge">[ஏற்றுக்கொள்ளப்பட்டது]</string>
+
+    <!-- NotificationsActivity -->
+    <string name="notifications_page_title">அறிவிப்புகள் பக்கம்</string>
+    <string name="btn_rate_now">இப்போது மதிப்பிடவும்</string>
+    <string name="btn_delete">நீக்கு</string>
+    <string name="toast_notification_deleted">அறிவிப்பு நீக்கப்பட்டது</string>
+
+    <!-- FindJobActivity -->
+    <string name="toast_failed_load_jobs_generic">வேலைகளை ஏற்ற முடியவில்லை</string>
+    <string name="toast_no_jobs_found">\'%1$s\' க்கு வேலைகள் கிடைக்கவில்லை</string>
+    <string name="toast_search_failed">தேடல் தோல்வியடைந்தது</string>
+    <string name="msg_no_jobs_available">வேலைகள் எதுவும் கிடைக்கவில்லை</string>
+    <string name="default_job_label">வேலை</string>
+
+    <!-- JobViewActivity -->
+    <string name="dialog_register_job_title">இந்த வேலையில் பதிவுசெய்யவும்</string>
+    <string name="hint_your_name">உங்கள் பெயர்</string>
+    <string name="hint_your_phone">உங்கள் தொலைபேசி</string>
+    <string name="hint_your_note">உங்கள் தேவையை எழுதவும்</string>
+    <string name="btn_submit">சமர்ப்பிக்க</string>
+    <string name="btn_cancel">ரத்து செய்</string>
+    <string name="toast_invalid_job_owner">தவறான வேலை உரிமையாளர்</string>
+    <string name="toast_invalid_job">தவறான வேலை</string>
+    <string name="toast_enter_name_phone">பெயர் மற்றும் தொலைபேசியை உள்ளிடவும்</string>
+    <string name="notification_applied_message">%1$s உங்கள் %2$s வேலைக்கு விண்ணப்பித்துள்ளார்</string>
+    <string name="toast_applied_success">விண்ணப்பம் வெற்றி</string>
+    <string name="toast_apply_failed">விண்ணப்பம் தோல்வியடைந்தது</string>
+
+    <!-- WorkDetailActivity Extra -->
+    <string name="toast_comment_posted">கருத்து பதிவேற்றப்பட்டது: %1$s</string>
+    <string name="toast_voice_input_not_supported">வாய்ஸ் உள்ளீடு ஆதரிக்கப்படவில்லை</string>
+    <string name="user_image">பயனரின் படம்</string>
+
+
+    <!-- Spinner -->
+    <string-array name="experience_levels">
+        <item>1 ஆண்டு</item>
+        <item>2 ஆண்டுகள்</item>
+        <item>3 ஆண்டுகள்</item>
+        <item>4 ஆண்டுகள்</item>
+        <item>5+ ஆண்டுகள்</item>
+    </string-array>
+
+</resources>

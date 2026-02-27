@@ -1,0 +1,13 @@
+<resources>
+    <!-- Use lavender everywhere -->
+    <color name="splash_background">#E6E6FA</color>
+    <color name="lavender_background">#E6E6FA</color>
+    <color name="text_primary">#4B0082</color>
+    
+    <!-- Standard colors -->
+    <color name="white">#FFFFFF</color>
+    
+    <!-- Material Design colors -->
+    <color name="purple_500">#6200EE</color>
+    <color name="gray_500">#9E9E9E</color>
+</resources>

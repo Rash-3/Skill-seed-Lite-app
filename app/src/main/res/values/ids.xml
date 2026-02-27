@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- IDs used only for programmatically created views in MyJobsActivity -->
+    <item name="completedJobsContainer" type="id"/>
+    <item name="activeJobsContainer" type="id"/>
+</resources>
